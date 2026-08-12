@@ -9,8 +9,8 @@ class Matcher:
         self.parser = Parser
         with open(config, "rt") as f:
             self.config = json.loads(f.read())
-        self.cur_handler = []   # 当前 handler 的累积缓冲
-        self.handlers = []      # 切出的完整 handler 段（每段是一个 inst dict 列表）
+        self.cur_handler = []  # 当前 handler 的累积缓冲
+        self.handlers = []  # 切出的完整 handler 段（每段是一个 inst dict 列表）
         self.vm_stack = []
         self.current_vm_depth_ = 0
         self.funcStart = []
@@ -74,5 +74,7 @@ class Matcher:
         for i, h in enumerate(self.handlers):
             entry = h[0]
             end = h[-1]
-            print(f"segment[{i:3d}] 入口={entry['off']:<10} {entry['asm']!r:42} "
-                  f"末尾={end['off']:<10} {end['asm']!r:30} 指令数={len(h)}")
+            print(
+                f"入口 = {entry['off']:<10} {entry['asm']!r:42} "
+                f"末尾 = {end['off']:<10} {end['asm']!r:30} 指令数 = {len(h)}"
+            )
