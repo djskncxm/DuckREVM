@@ -1,0 +1,18 @@
+{
+  "ctx": {
+    "pc_reg": "x19",
+    "ctx_base": "x23"
+  },
+  "handlers": [
+    {
+      "addr": "0x2aea90",
+      "end_addr": "0x2af620",
+      "name": "VM_ENTER"
+    },
+    {
+      "addr": "0x2af624",
+      "end_addr": "0x2af678",
+      "name": "ROR64"
+    }
+  ]
+}
