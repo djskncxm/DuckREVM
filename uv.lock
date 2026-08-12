@@ -1,0 +1,84 @@
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[[package]]
+name = "duckrevm"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "keystone-engine" },
+    { name = "miasm" },
+    { name = "pypcode" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "keystone-engine", specifier = ">=0.9.2" },
+    { name = "miasm", specifier = ">=0.1.5" },
+    { name = "pypcode", specifier = ">=4.0.0" },
+]
+
+[[package]]
+name = "future"
+version = "1.0.0"
+source = { registry = "https://pypi.mirrors.ustc.edu.cn/simple/" }
+sdist = { url = "https://mirrors.ustc.edu.cn/pypi/packages/a7/b2/4140c69c6a66432916b26158687e821ba631a4c9273c474343badf84d3ba/future-1.0.0.tar.gz", hash = "sha256:bd2968309307861edae1458a4f8a4f3598c03be43b97521076aebf5d94c07b05", size = 1228490, upload-time = "2024-02-21T11:52:38.461Z" }
+wheels = [
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/da/71/ae30dadffc90b9006d77af76b393cb9dfbfc9629f339fc1574a1c52e6806/future-1.0.0-py3-none-any.whl", hash = "sha256:929292d34f5872e70396626ef385ec22355a1fae8ad29e1a734c3e43f9fbc216", size = 491326, upload-time = "2024-02-21T11:52:35.956Z" },
+]
+
+[[package]]
+name = "keystone-engine"
+version = "0.9.2"
+source = { registry = "https://pypi.mirrors.ustc.edu.cn/simple/" }
+sdist = { url = "https://mirrors.ustc.edu.cn/pypi/packages/0a/65/3a2e7e55cc1db188869bbbacee60036828330e0ce57fc5f05a3167ab4b4d/keystone-engine-0.9.2.tar.gz", hash = "sha256:2f7af62dab0ce6c2732dbb4f31cfa2184a8a149e280b96b92ebc0db84c6e50f5", size = 2813059, upload-time = "2020-06-21T14:13:59.951Z" }
+wheels = [
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/1c/ad/a609493a534049cae43660689b2c5908117746e238f12dc76619d68a223a/keystone_engine-0.9.2-py2.py3-none-macosx_10_14_x86_64.whl", hash = "sha256:dafcc3d9450c239cbc54148855b79c4b387777099c6d054005c835768cf955f2", size = 2950758, upload-time = "2020-06-21T14:13:53.225Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/0b/cf/b8eb6956565e91a9a003b1c612765cfe007a1d0b1c6e667dc569ea519f51/keystone_engine-0.9.2-py2.py3-none-manylinux1_i686.whl", hash = "sha256:9e04dea5a2b50509b7b707abdb395de42772c40faa36131ea94482fba8dd5d9f", size = 1785427, upload-time = "2020-06-21T14:13:54.624Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/01/5c/40ffbec589262f49ff7c463d96ff0bfab0fbd98d9d869c370a70853a13fb/keystone_engine-0.9.2-py2.py3-none-manylinux1_x86_64.whl", hash = "sha256:5a5316a34323620b1bba31dcfe9e4b4ca6f0c030e82fc7a151da7c8fbe81a379", size = 1766182, upload-time = "2020-06-21T14:13:55.817Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/88/b9/a9d8b6837346b86bcdda56e5c3fe4ac51f98f4ed40bf71fb6bd8605516da/keystone_engine-0.9.2-py2.py3-none-win32.whl", hash = "sha256:9f81e480904a405ef008f1d9f0e4a05e37d2bd83c5218a27136e1a294b02c1f6", size = 1318239, upload-time = "2020-06-21T14:13:57.122Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/a4/8d/58471cb026de45397b29ba4b37ae3e20b434fae14c4b92fd3e9771a7bac8/keystone_engine-0.9.2-py2.py3-none-win_amd64.whl", hash = "sha256:c91db1ff16d9d094e00d1827107d1b4afd5e63ce19b491a0140e660635000e8b", size = 1370823, upload-time = "2020-06-21T14:13:58.476Z" },
+]
+
+[[package]]
+name = "miasm"
+version = "0.1.5"
+source = { registry = "https://pypi.mirrors.ustc.edu.cn/simple/" }
+dependencies = [
+    { name = "future" },
+    { name = "pyparsing" },
+]
+sdist = { url = "https://mirrors.ustc.edu.cn/pypi/packages/9d/53/706e9d24936f53dace112f01130c6e46773551dd19cfd6118c1b35fbb836/miasm-0.1.5.tar.gz", hash = "sha256:e90d5886cdff7601747e8c6ae0e874356436d848e5be2a44642de9d29762dc75", size = 618342, upload-time = "2023-04-18T21:29:15.47Z" }
+
+[[package]]
+name = "pyparsing"
+version = "2.4.7"
+source = { registry = "https://pypi.mirrors.ustc.edu.cn/simple/" }
+sdist = { url = "https://mirrors.ustc.edu.cn/pypi/packages/c1/47/dfc9c342c9842bbe0036c7f763d2d6686bcf5eb1808ba3e170afdb282210/pyparsing-2.4.7.tar.gz", hash = "sha256:c203ec8783bf771a155b207279b9bccb8dea02d8f0c9e5f8ead507bc3246ecc1", size = 649718, upload-time = "2020-04-05T22:21:25.349Z" }
+wheels = [
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/8a/bb/488841f56197b13700afd5658fc279a2025a39e22449b7cf29864669b15d/pyparsing-2.4.7-py2.py3-none-any.whl", hash = "sha256:ef9d7589ef3c200abe66653d3f1ab1033c3c419ae9b9bdb1240a85b024efc88b", size = 67842, upload-time = "2020-04-05T22:21:22.897Z" },
+]
+
+[[package]]
+name = "pypcode"
+version = "4.0.0"
+source = { registry = "https://pypi.mirrors.ustc.edu.cn/simple/" }
+sdist = { url = "https://mirrors.ustc.edu.cn/pypi/packages/6f/34/c291a25fa611788f4f6e7bf48a4c2c1ca72471e61fa67835d3543f91e840/pypcode-4.0.0.tar.gz", hash = "sha256:1a83fa81769a2c1cfe8024ad627977edb99ed7ecb76dbc12722416fb7a54ec34", size = 2328402, upload-time = "2026-05-16T01:10:02.653Z" }
+wheels = [
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/b0/fd/84948ade4dd8b6fa6681dc73323e97308fe50d239c49cb31d534a5fbafc1/pypcode-4.0.0-cp312-cp312-macosx_10_14_x86_64.whl", hash = "sha256:3d0302f183a9d4b577d664047ddda39d768c12265a4356ad0a9336e599b5d480", size = 14545711, upload-time = "2026-05-16T01:09:19.593Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/08/b6/a1b33f81da22caaf5a77c7809b31b5f814666b396d305f1104d9a1084e32/pypcode-4.0.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:bb27fe22e5a4f8f9f931faba87100023bf52423a57bf6eb798074261db71f430", size = 14513608, upload-time = "2026-05-16T01:09:23.149Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/8f/02/69835bd082500144276c406a72fcf548bf44fa25e90a37e353579f8ae069/pypcode-4.0.0-cp312-cp312-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:45918419338244f5d3877cedb2f26443c40f65f7c27e8ca079ca2f5005335b50", size = 14601239, upload-time = "2026-05-16T01:09:25.714Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/2a/88/bb0e611dad34e60a12fe84efe1d5ea87cb301f68dcbd45a131a591b11b54/pypcode-4.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e473230895117f683629f8dd64c630d68d4246b5bfce19e3b49b22d6f44ba266", size = 14636300, upload-time = "2026-05-16T01:09:28.187Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/cb/8c/5408a87bf7d07c7415bcb42e10ccad241e4c4fdfb8b6a892457d86211858/pypcode-4.0.0-cp312-cp312-win_amd64.whl", hash = "sha256:c0afad61c2f47a72e865e4280c6df8ac4e12631d04cf0686f7d2988e88e0d20e", size = 14378712, upload-time = "2026-05-16T01:09:30.944Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/82/b0/a3a27f8eb6f63012d73cbd43d01e38b9831e3eacb9048f7323ff910c4a07/pypcode-4.0.0-cp313-cp313-macosx_10_14_x86_64.whl", hash = "sha256:ba1f0dfc74ed5289be19ade05eb418c9fde56c3b212e073b8c5b4ab52f798a72", size = 14545747, upload-time = "2026-05-16T01:09:33.778Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/5a/62/71358187738ddf420c188fb26fbb0e1476eff4ecce8676754c6fe783d621/pypcode-4.0.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:dd7c79b6e0547e09b5e35d30a3548e8604f829a376dabf0b44c722e57a6acb1f", size = 14513524, upload-time = "2026-05-16T01:09:36.656Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/af/a8/c7c20b205ef24192ea63d5e9856441b49f39f1791d2c517064693177db7c/pypcode-4.0.0-cp313-cp313-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:22ccdf601702daaabf4b81b3d82a28f12a9f1dda348912de50201d3baadc5857", size = 14600798, upload-time = "2026-05-16T01:09:39.746Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/e2/21/abc16dac6c810a3b7e064a238f7d15de807b84a4a222af1f58d5beeca642/pypcode-4.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:214aeed946e33293d398b22af57cab92ceff733f684bc2c25d74efac21115e93", size = 14636281, upload-time = "2026-05-16T01:09:42.323Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/77/79/69ce09a6e66f581579025763a2bd0f2c2c9e2c09e97a354de5585fc9c56b/pypcode-4.0.0-cp313-cp313-win_amd64.whl", hash = "sha256:9e5ff5796d5b9c99a0bc93072a3ea22f0ddf52c9d80948e15f4f8ed7d2f3beba", size = 14378643, upload-time = "2026-05-16T01:09:45.26Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/65/cb/2f739552efbc5523e1f4e88449a85b5d026b998b940797a0596e3d72699c/pypcode-4.0.0-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:3fde794da333ac5c6fbb78046490bf5bbe7bb22892a62f74acfb94c97e5f7a59", size = 14545615, upload-time = "2026-05-16T01:09:48.029Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/69/8f/41860c28f5b1e0a26687e735cb5b90098ac78dafd2918efd81a27f6d047e/pypcode-4.0.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:03c455d581a948ff63b8ac8ceef116f23c07aba7220d9af000d263b40711fa00", size = 14513469, upload-time = "2026-05-16T01:09:50.775Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/db/b6/b2a92f006fa1823a1d13e7ca47ffa112590001a22b03476e70a435216dbe/pypcode-4.0.0-cp314-cp314-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:d3283a8af005b0310699a047934959bdfbf0504380333dc7fb41dfbf185572bf", size = 14601338, upload-time = "2026-05-16T01:09:53.758Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/0a/61/47ebdab632efa8f82623b4ea115927caaeb5a91446369cb6d322623f513b/pypcode-4.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:939df61883a011136e13b414bdc92584e5ce3a5341a12a0398e2fd4dc8734250", size = 14636311, upload-time = "2026-05-16T01:09:56.648Z" },
+    { url = "https://mirrors.ustc.edu.cn/pypi/packages/04/11/f64bb7c7e25078622b77e42ec34db6b9a705c02bed4fc5ceab8e746833c9/pypcode-4.0.0-cp314-cp314-win_amd64.whl", hash = "sha256:b9ef032ee56a6fa59753b092463059c56338d3edfc30582c9d44b4dda772f098", size = 14526941, upload-time = "2026-05-16T01:09:59.649Z" },
+]
