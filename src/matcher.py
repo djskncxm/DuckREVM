@@ -1,23 +1,19 @@
 import json
 
-
+from .interpreter import Interpreter
 from .parse import TraceParser
 
 
 class Matcher:
-    def __init__(self, Parser: TraceParser, config: str) -> None:
+    def __init__(self, Parser: TraceParser, interpreter: Interpreter) -> None:
         self.parser = Parser
-        with open(config, "rt") as f:
-            self.config = json.loads(f.read())
+        self.interpreter = interpreter
         self.cur_handler = []  # 当前 handler 的累积缓冲
         self.handlers = []  # 切出的完整 handler 段（每段是一个 inst dict 列表）
         self.vm_stack = []
         self.current_vm_depth_ = 0
         self.funcStart = []
         self.funcEnd = []
-        for i in self.config["handlers"]:
-            self.funcStart.append(i["addr"])
-            self.funcEnd.append(i["end_addr"])
 
     @staticmethod
     def _asm(inst: dict) -> str:
@@ -50,6 +46,9 @@ class Matcher:
                     self.cur_handler.append(inst)
                     self.handlers.append(self.cur_handler)
                     self.cur_handler = []
+                    # handler 边界：清空寄存器写者，避免上一段的 add xR,x25,xR
+                    # 泄漏到下一段，导致 br xR 被误判为 dispatch
+                    last_writer.clear()
                 else:
                     self.cur_handler.append(inst)
 
@@ -67,7 +66,13 @@ class Matcher:
         if self.cur_handler:
             self.handlers.append(self.cur_handler)
 
-        self.report()
+        self.handlers = self.handlers[1:-1]
+
+        # 统一解释每一段切出的 handler
+        for k, h in enumerate(self.handlers):
+            self.interpreter.a(h)
+            # print(k, "-----------------------------------------------")
+            break
 
     def report(self):
         print(f"共切出 {len(self.handlers)} 段")
