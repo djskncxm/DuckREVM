@@ -39,7 +39,7 @@ class TraceParser:
         # 若列数不足，补空字符串，防止 IndexError（可选增强）
         while len(parts) < 7:
             parts.append("")
-        seq, pc, off, asm, read, write, extra = parts[:7]
+        seq, pc, off, asm, read, write, syscall = parts[:7]
         return {
             "type": "insn",
             "seq": seq.strip(),
@@ -48,7 +48,7 @@ class TraceParser:
             "asm": asm.strip('" '),
             "read": TraceParser.parse_json_obj(read),
             "write": TraceParser.parse_json_obj(write),
-            "extra": TraceParser.parse_json_obj(extra),
+            "syscall": TraceParser.parse_json_obj(syscall),
         }
 
     def iter_atomic_objects(self) -> Iterator[dict[str, Any]]:
