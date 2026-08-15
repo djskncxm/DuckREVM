@@ -7,6 +7,6 @@ wheels/
 *.egg-info
 trace_logs/
 *.log
-
+libksxgs.so.i64
 # Virtual environments
 .venv

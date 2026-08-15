@@ -17,7 +17,8 @@ class Matcher:
     def _asm(inst: dict) -> str:
         return inst["asm"].lower().replace(" ", "")
 
-    def match(self):
+    def split(self):
+        """只切 handler 段, 不解释。返回 self.handlers (已掐头去尾)。"""
         # 寄存器级数据流：reg -> 最后一次写入该寄存器的指令 asm
         last_writer: dict[str, str] = {}
 
@@ -65,11 +66,14 @@ class Matcher:
             self.handlers.append(self.cur_handler)
 
         self.handlers = self.handlers[1:-1]
+        return self.handlers
 
-        # 统一解释每一段切出的 handler
+    def match(self):
+        self.split()
+        # 统一解释每一段切出的 handler (VEX -> DFG -> 短 IR)
         for k, h in enumerate(self.handlers):
-            self.interpreter.a(h)
-            # print(k, "-----------------------------------------------")
+            for line in self.interpreter.analyze(h):
+                print(line)
             break
 
     def report(self):
