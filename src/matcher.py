@@ -1,5 +1,3 @@
-import json
-
 from .interpreter import Interpreter
 from .parse import TraceParser
 

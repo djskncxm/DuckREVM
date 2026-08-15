@@ -1,0 +1,167 @@
+IRSB {
+   t0:Ity_I64 t1:Ity_I64 t2:Ity_I64 t3:Ity_I64 t4:Ity_I64 t5:Ity_I64 t6:Ity_I64 t7:Ity_I64 t8:Ity_I64 t9:Ity_I64 t10:Ity_I64 t11:Ity_I64 t12:Ity_I64 t13:Ity_I64 t14:Ity_I64 t15:Ity_I64 t16:Ity_I64 t17:Ity_I64 t18:Ity_I64 t19:Ity_I64 t20:Ity_I64 t21:Ity_I64 t22:Ity_I64 t23:Ity_I64 t24:Ity_I64 t25:Ity_I64 t26:Ity_I32 t27:Ity_I32 t28:Ity_I32 t29:Ity_I32 t30:Ity_I64 t31:Ity_I64 t32:Ity_I64 t33:Ity_I32 t34:Ity_I32 t35:Ity_I32 t36:Ity_I32 t37:Ity_I64 t38:Ity_I64 t39:Ity_I64 t40:Ity_I64 t41:Ity_I64 t42:Ity_I64 t43:Ity_I64 t44:Ity_I64 t45:Ity_I64 t46:Ity_I64 t47:Ity_I64 t48:Ity_I64 t49:Ity_I64 t50:Ity_I64 t51:Ity_I64 t52:Ity_I64 t53:Ity_I64 t54:Ity_I64 t55:Ity_I64 t56:Ity_I32 t57:Ity_I64 t58:Ity_I64 t59:Ity_I64 t60:Ity_I64 t61:Ity_I16 t62:Ity_I64 t63:Ity_I64 t64:Ity_I64 t65:Ity_I64 t66:Ity_I64 t67:Ity_I64 t68:Ity_I64 t69:Ity_I64 t70:Ity_I64 t71:Ity_I64 t72:Ity_I64 t73:Ity_I32 t74:Ity_I64 t75:Ity_I64 t76:Ity_I32 t77:Ity_I64 t78:Ity_I32 t79:Ity_I64 t80:Ity_I64 t81:Ity_I64 t82:Ity_I64 t83:Ity_I32 t84:Ity_I64 t85:Ity_I64 t86:Ity_I64 t87:Ity_I64 t88:Ity_I32 t89:Ity_I32 t90:Ity_I64 t91:Ity_I32 t92:Ity_I64 t93:Ity_I64 t94:Ity_I64 t95:Ity_I64 t96:Ity_I32 t97:Ity_I32 t98:Ity_I64 t99:Ity_I32 t100:Ity_I64 t101:Ity_I1 t102:Ity_I64 t103:Ity_I64 t104:Ity_I64 t105:Ity_I64 t106:Ity_I64 t107:Ity_I64 t108:Ity_I64 t109:Ity_I64 t110:Ity_I32 t111:Ity_I64 t112:Ity_I64 t113:Ity_I64 t114:Ity_I64 t115:Ity_I64 t116:Ity_I64 t117:Ity_I64 t118:Ity_I64 t119:Ity_I32 t120:Ity_I32 t121:Ity_I64 t122:Ity_I32 t123:Ity_I64 t124:Ity_I32 t125:Ity_I32 t126:Ity_I64 t127:Ity_I64 t128:Ity_I32 t129:Ity_I32 t130:Ity_I64 t131:Ity_I1 t132:Ity_I32 t133:Ity_I32 t134:Ity_I1 t135:Ity_I32 t136:Ity_I64 t137:Ity_I32
+
+   00 | ------ IMark(0x1d218, 4, 0) ------ ldr w8, [sp, #0x8]
+   01 | t54 = GET:I64(xsp)
+   02 | t53 = Add64(t54,0x0000000000000008)
+   03 | t56 = LDle:I32(t53)
+   04 | t116 = 32Uto64(t56)
+   05 | t55 = t116
+   06 | PUT(pc) = 0x000000000001d21c
+   07 | ------ IMark(0x1d21c, 4, 0) ------ ldr x9, [x26, #0x8]
+   08 | t58 = GET:I64(x26)
+   09 | t57 = Add64(t58,0x0000000000000008)
+   10 | t3 = LDle:I64(t57)
+   11 | ------ IMark(0x1d220, 4, 0) ------ mov w10, #-0x1
+   12 | ------ IMark(0x1d224, 4, 0) ------ add x8, x8, x9
+   13 | t7 = Add64(t55,t3)
+   14 | ------ IMark(0x1d228, 4, 0) ------ add x8, x8, x10
+   15 | t11 = Add64(t7,0x00000000ffffffff)
+   16 | PUT(pc) = 0x000000000001d22c
+   17 | ------ IMark(0x1d22c, 4, 0) ------ ldrsh x10, [x26]
+   18 | t61 = LDle:I16(t58)
+   19 | t117 = 16Sto64(t61)
+   20 | t60 = t117
+   21 | ------ IMark(0x1d230, 4, 0) ------ neg x9, x9
+   22 | t15 = Sub64(0x0000000000000000,t3)
+   23 | ------ IMark(0x1d234, 4, 0) ------ and x8, x8, x9
+   24 | t19 = And64(t11,t15)
+   25 | ------ IMark(0x1d238, 4, 0) ------ and x9, x8, #0xffffffff
+   26 | t64 = And64(t19,0x00000000ffffffff)
+   27 | PUT(pc) = 0x000000000001d23c
+   28 | ------ IMark(0x1d23c, 4, 0) ------ str x9, [x21, x10]
+   29 | t68 = GET:I64(x21)
+   30 | t66 = Add64(t68,t60)
+   31 | STle(t66) = t64
+   32 | PUT(pc) = 0x000000000001d240
+   33 | ------ IMark(0x1d240, 4, 0) ------ ldr w9, [x26, #0x10]
+   34 | t70 = Add64(t58,0x0000000000000010)
+   35 | t73 = LDle:I32(t70)
+   36 | t118 = 32Uto64(t73)
+   37 | t72 = t118
+   38 | PUT(pc) = 0x000000000001d244
+   39 | ------ IMark(0x1d244, 4, 0) ------ ldr x10, [sp, #0x20]
+   40 | t74 = Add64(t54,0x0000000000000020)
+   41 | t25 = LDle:I64(t74)
+   42 | PUT(x10) = t25
+   43 | ------ IMark(0x1d248, 4, 0) ------ add w8, w9, w8
+   44 | t119 = 64to32(t72)
+   45 | t76 = t119
+   46 | t120 = 64to32(t19)
+   47 | t78 = t120
+   48 | t29 = Add32(t76,t78)
+   49 | t121 = 32Uto64(t29)
+   50 | t80 = t121
+   51 | PUT(pc) = 0x000000000001d24c
+   52 | ------ IMark(0x1d24c, 4, 0) ------ str w8, [sp, #0x8]
+   53 | t81 = Add64(t54,0x0000000000000008)
+   54 | t122 = 64to32(t80)
+   55 | t83 = t122
+   56 | STle(t81) = t83
+   57 | PUT(pc) = 0x000000000001d250
+   58 | ------ IMark(0x1d250, 4, 0) ------ ldr w9, [x10]
+   59 | t88 = LDle:I32(t25)
+   60 | t123 = 32Uto64(t88)
+   61 | t87 = t123
+   62 | PUT(x9) = t87
+   63 | ------ IMark(0x1d254, 4, 0) ------ cmp w9, w8
+   64 | t124 = 64to32(t87)
+   65 | t89 = t124
+   66 | t125 = 64to32(t80)
+   67 | t91 = t125
+   68 | t126 = 32Uto64(t89)
+   69 | t93 = t126
+   70 | t127 = 32Uto64(t91)
+   71 | t94 = t127
+   72 | PUT(cc_op) = 0x0000000000000003
+   73 | PUT(cc_dep1) = t93
+   74 | PUT(cc_dep2) = t94
+   75 | PUT(cc_ndep) = 0x0000000000000000
+   76 | ------ IMark(0x1d258, 4, 0) ------ csel w8, w9, w8, hi
+   77 | t128 = 64to32(t80)
+   78 | t97 = t128
+   79 | t129 = 64to32(t87)
+   80 | t99 = t129
+   81 | t132 = 64to32(t93)
+   82 | t133 = 64to32(t94)
+   83 | t131 = CmpLT32U(t133,t132)
+   84 | t130 = 1Uto64(t131)
+   85 | t107 = t130
+   86 | t134 = 64to1(t107)
+   87 | t101 = t134
+   88 | t135 = ITE(t101,t99,t97)
+   89 | t96 = t135
+   90 | t136 = 32Uto64(t96)
+   91 | t95 = t136
+   92 | PUT(pc) = 0x000000000001d25c
+   93 | ------ IMark(0x1d25c, 4, 0) ------ str w8, [x10]
+   94 | t137 = 64to32(t95)
+   95 | t110 = t137
+   96 | STle(t25) = t110
+   97 | ------ IMark(0x1d260, 4, 0) ------ add x8, x26, #0x18
+   98 | t43 = Add64(t58,0x0000000000000018)
+   99 | PUT(pc) = 0x000000000001d264
+   100 | ------ IMark(0x1d264, 4, 0) ------ ldr x8, [x8]
+   101 | t45 = LDle:I64(t43)
+   102 | ------ IMark(0x1d268, 4, 0) ------ add x26, x26, #0x20
+   103 | t48 = Add64(t58,0x0000000000000020)
+   104 | PUT(x26) = t48
+   105 | ------ IMark(0x1d26c, 4, 0) ------ add x8, x25, x8
+   106 | t49 = GET:I64(x25)
+   107 | t52 = Add64(t49,t45)
+   108 | PUT(x8) = t52
+   109 | ------ IMark(0x1d270, 4, 0) ------ br x8
+   NEXT: PUT(pc) = t52; Ijk_Boring
+}
+
+
+ldr	w8, [sp, #8]
+ldr	x9, [x26, #8]
+mov	w10, #-1
+add	x8, x8, x9
+add	x8, x8, x10
+ldrsh	x10, [x26]
+neg	x9, x9
+and	x8, x8, x9
+and	x9, x8, #0xffffffff
+str	x9, [x21, x10]
+ldr	w9, [x26, #0x10]
+ldr	x10, [sp, #0x20]
+add	w8, w9, w8
+str	w8, [sp, #8]
+ldr	w9, [x10]
+cmp	w9, w8
+csel	w8, w9, w8, hi
+str	w8, [x10]
+add	x8, x26, #0x18
+ldr	x8, [x8]
+add	x26, x26, #0x20
+add	x8, x25, x8
+br	x8
+
+
+x21: x10 = [x26] -> Add64(x21,x10) -> [0xb4000073dbd387E0] = 0x2dc8
+
+6fe5	0x7450c5d218  	0x1d218   	"ldr w8, [sp, #0x8]"	{"SP":"0xb4000073dbd385d0"} 	{"W8":"0x2dc8"}             	{}
+6fe6	0x7450c5d21c  	0x1d21c   	"ldr x9, [x26, #0x8]"	{"X26":"0xb400007689d6f018"}	{"X9":"0x1"}                	{}
+6fe7	0x7450c5d220  	0x1d220   	"mov w10, #-0x1"	{}                          	{"W10":"0xffffffff"}        	{}
+6fe8	0x7450c5d224  	0x1d224   	"add x8, x8, x9"	{"X8":"0x2dc8","X9":"0x1"}  	{"X8":"0x2dc9"}             	{}
+6fe9	0x7450c5d228  	0x1d228   	"add x8, x8, x10"	{"X8":"0x2dc9","X10":"0xffffffff"}	{"X8":"0x100002dc8"}        	{}
+6fea	0x7450c5d22c  	0x1d22c   	"ldrsh x10, [x26]"	{"X26":"0xb400007689d6f018"}	{"X10":"0x90"}              	{}
+6feb	0x7450c5d230  	0x1d230   	"neg x9, x9"	{"X9":"0x1"}                	{"X9":"0xffffffffffffffff"} 	{}
+6fec	0x7450c5d234  	0x1d234   	"and x8, x8, x9"	{"X8":"0x100002dc8","X9":"0xffffffffffffffff"}	{"X8":"0x100002dc8"}        	{}
+6fed	0x7450c5d238  	0x1d238   	"and x9, x8, #0xffffffff"	{"X8":"0x100002dc8"}        	{"X9":"0x2dc8"}             	{}
+6fee	0x7450c5d23c  	0x1d23c   	"str x9, [x21, x10]"	{"X9":"0x2dc8","X21":"0xb4000073dbd38750","X10":"0x90"}	{}                          	{}
+6fef	0x7450c5d240  	0x1d240   	"ldr w9, [x26, #0x10]"	{"X26":"0xb400007689d6f018"}	{"W9":"0x80"}               	{}
+6ff0	0x7450c5d244  	0x1d244   	"ldr x10, [sp, #0x20]"	{"SP":"0xb4000073dbd385d0"} 	{"X10":"0xb4000073dbd38710"}	{}
+6ff1	0x7450c5d248  	0x1d248   	"add w8, w9, w8"	{"W9":"0x80","W8":"0x2dc8"} 	{"W8":"0x2e48"}             	{}
+6ff2	0x7450c5d24c  	0x1d24c   	"str w8, [sp, #0x8]"	{"W8":"0x2e48","SP":"0xb4000073dbd385d0"}	{}                          	{}
+6ff3	0x7450c5d250  	0x1d250   	"ldr w9, [x10]"	{"X10":"0xb4000073dbd38710"}	{"W9":"0x2dc8"}             	{}
+6ff4	0x7450c5d254  	0x1d254   	"cmp w9, w8"	{"W9":"0x2dc8","W8":"0x2e48"}	{}                          	{}
+6ff5	0x7450c5d258  	0x1d258   	"csel w8, w9, w8, hi"	{"W9":"0x2dc8","W8":"0x2e48"}	{"W8":"0x2e48"}             	{}
+6ff6	0x7450c5d25c  	0x1d25c   	"str w8, [x10]"	{"W8":"0x2e48","X10":"0xb4000073dbd38710"}	{}                          	{}
+6ff7	0x7450c5d260  	0x1d260   	"add x8, x26, #0x18"	{"X26":"0xb400007689d6f018"}	{"X8":"0xb400007689d6f030"} 	{}
+6ff8	0x7450c5d264  	0x1d264   	"ldr x8, [x8]"	{"X8":"0xb400007689d6f030"} 	{"X8":"0x5e74"}             	{}
+6ff9	0x7450c5d268  	0x1d268   	"add x26, x26, #0x20"	{"X26":"0xb400007689d6f018"}	{"X26":"0xb400007689d6f038"}	{}
+6ffa	0x7450c5d26c  	0x1d26c   	"add x8, x25, x8"	{"X25":"0x7450c573a4","X8":"0x5e74"}	{"X8":"0x7450c5d218"}       	{}
+6ffb	0x7450c5d270  	0x1d270   	"br x8"	{"X8":"0x7450c5d218"}       	{}                          	{}
